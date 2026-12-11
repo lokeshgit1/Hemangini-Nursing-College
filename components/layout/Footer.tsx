@@ -225,6 +225,10 @@ export function Footer({ site, courses }: FooterProps) {
             </Link>
           </nav>
         </div>
+
+        <p className="mt-4 text-center text-[11px] tracking-wide text-white/45">
+          created by @aayratechX
+        </p>
       </div>
     </footer>
   );
